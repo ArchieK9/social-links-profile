@@ -27,8 +27,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [https://your-solution-url.com](https://your-solution-url.com)
-- Live Site URL: [https://your-live-site-url.com](https://your-live-site-url.com)
+- Solution URL: [https://github.com/ArchieK9/social-links-profile](https://github.com/ArchieK9/social-links-profile)
+- Live Site URL: [https://social-links-profile-flame-rho.vercel.app/](https://social-links-profile-flame-rho.vercel.app/)
 
 ## My process
 
