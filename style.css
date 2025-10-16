@@ -1,30 +1,30 @@
 :root{
-  --Green: hsl(75, 94%, 57%);
-  --Grey-700: hsl(0, 0%, 20%);
-  --Grey-800: hsl(0, 0%, 12%);
-  --Grey-900: hsl(0, 0%, 8%);
-  --White: hsl(0, 0%, 100%);
+  --green: hsl(75, 94%, 57%);
+  --grey-700: hsl(0, 0%, 20%);
+  --grey-800: hsl(0, 0%, 12%);
+  --grey-900: hsl(0, 0%, 8%);
+  --white: hsl(0, 0%, 100%);
 }
 
 @font-face {
   font-family: "Inter";
-  src: url("./assets/fonts/Inter-VariableFont_slnt\,wght.ttf") format("truetype");
+  src: url("./assets/fonts/Inter-VariableFont_slnt,wght.ttf") format("truetype");
   font-style: normal;
 }
 
 body{
-  font-family: "inter", sans-serif;
+  font-family: "Inter", sans-serif;
   margin: 0;
-  padding: 5rem 1rem;
+  padding: clamp(2rem, 5vw, 5rem) 1rem;  
   min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: var(--Grey-900);
+  background-color: var(--grey-900);
 }
 
 .profile-card{
-  background-color: var(--Grey-800);
+  background-color: var(--grey-800);
   width: auto;
   text-align: center;
   display: flex;
@@ -34,16 +34,12 @@ body{
   border-radius: 12px;
 }
 
-h1{
-  color: var(--White);
+h1,p{
+  color: var(--white);
 }
 
 b{
-  color: var(--Green);
-}
-
-p{
-  color: var(--White);
+  color: var(--green);
 }
 
 .avatar{
@@ -72,16 +68,17 @@ p{
   border: none;
   padding: 1rem;
   border-radius: .5rem;
-  color: var(--White);
-  background-color: var(--Grey-700);
+  color: var(--white);
+  background-color: var(--grey-700);
   font-weight: bold;
-  font-size: 14px;
+  font-size: 0.875rem;
   text-decoration: none;
+  transition: background-color 0.3s;
+  cursor: pointer;
 }
 .social-btn:hover{
-  background-color: var(--Green);
-  cursor: pointer;
-  transition: .3s;
+  background-color: var(--green);
+
 }
 
 
@@ -92,4 +89,10 @@ p{
   overflow: hidden;
   clip: rect(0,0,0,0);
   border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .social-btn:hover{
+  transition: none;
+  }
 }
